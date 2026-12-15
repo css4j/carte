@@ -26,7 +26,7 @@ module io.sf.carte.report {
 	requires io.sf.carte.echosvg.anim;
 	requires io.sf.carte.echosvg.transcoder;
 	requires java.desktop;
-	requires static htmlparser;
+	requires static nu.validator.htmlparser;
 	requires static org.jfree.jfreechart;
 	requires static org.knowm.xchart;
 }

@@ -25,6 +25,7 @@ repositories {
 		}
 		content {
 			includeGroupByRegex 'io\\.sf\\..*'
+			includeGroup 'io.github.carlosame'
 		}
 	}
 }
@@ -70,11 +71,10 @@ java {
 dependencies {
 	implementation "io.sf.carte:xml-dtd:${xmlDtdVersion}"
 	api "io.sf.carte:css4j:${css4jVersion}"
-	implementation "nu.validator:htmlparser:${htmlparserVersion}"
+	implementation "io.github.carlosame:htmlparser:${htmlparserVersion}"
 }
 
 extraJavaModuleInfo {
-	automaticModule("htmlparser-${htmlparserVersion}.jar", 'htmlparser')
 	automaticModule('com.madgag:animated-gif-lib', 'com.madgag.gif.fmsware')
 	automaticModule('commons-logging:commons-logging', 'commons.logging')
 	automaticModule('de.erichseifert.vectorgraphics2d:VectorGraphics2D', 'de.erichseifert.vectorgraphics2d')
