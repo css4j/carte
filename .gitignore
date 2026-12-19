@@ -16,6 +16,8 @@
 *.iml
 *.iws
 
+.openidea/
+
 # Gradle
 **/build/
 /.gradle
